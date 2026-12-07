@@ -7,6 +7,13 @@ Personal patches for [Reseam](https://reseam.app), built from the official [patc
 ## Patches
 
 <!-- patches:start -->
+
+### `com.instagram.android` 453.0.0.57.79
+
+| Patch | What it does |
+|---|---|
+| Hide comment buttons | Hides the comment button in the Home feed and in Reels. Enable the official "Fix signature check" patch too, or the app will not start. |
+
 <!-- patches:end -->
 
 ## How it works
