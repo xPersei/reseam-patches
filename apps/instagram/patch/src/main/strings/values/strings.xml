@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hide_comment_buttons">Hide comment buttons</string>
+    <string name="hide_comment_buttons_description">Hides the comment button in the Home feed and in Reels. Enable the official \"Fix signature check\" patch too, or the app will not start.</string>
+</resources>

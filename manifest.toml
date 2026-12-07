@@ -1,0 +1,5 @@
+[bundle]
+name = "xpersei-patches"
+author = "xPersei"
+description = "Personal Reseam patches"
+format_version = 1
